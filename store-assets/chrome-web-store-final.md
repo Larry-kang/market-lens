@@ -11,7 +11,7 @@ GitHub Pages is not available for the current repository state.
 ### Fastest ways to get a privacy policy URL
 
 1. Make `Larry-kang/market-lens` public, then enable GitHub Pages from `main` root.
-2. Keep the repo private and publish [privacy.html](C:/Users/kqazk/OneDrive/文件/Playground/etf-price-extension/privacy.html) somewhere else public.
+2. Keep the repo private and publish [privacy.html](https://larry-kang.github.io/market-lens/privacy.html) somewhere else public.
 
 If you switch the repo to public and then enable Pages, the expected privacy policy URL will be:
 
@@ -114,7 +114,7 @@ Recommended answers based on the current extension behavior:
 
 ### Privacy policy URL
 
-Use the final public URL for [privacy.html](C:/Users/kqazk/OneDrive/文件/Playground/etf-price-extension/privacy.html).
+Use the final public URL for [privacy.html](https://larry-kang.github.io/market-lens/privacy.html).
 
 If you make the repo public and enable GitHub Pages, use:
 
