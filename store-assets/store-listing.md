@@ -80,4 +80,4 @@ Show inline BTC, sats, ETF, and stock equivalents next to visible prices on web 
 
 ## Suggested privacy policy URL
 
-Publish [privacy.html](C:/Users/kqazk/OneDrive/文件/Playground/etf-price-extension/privacy.html) to GitHub Pages or another public URL and use that link in the dashboard.
+Publish [privacy.html](https://larry-kang.github.io/market-lens/privacy.html) to GitHub Pages or another public URL and use that link in the dashboard.

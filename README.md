@@ -21,7 +21,7 @@ Market Lens is a Chrome extension that converts visible web prices into BTC, sat
 1. Open `chrome://extensions`
 2. Enable Developer mode
 3. Click `Load unpacked`
-4. Select this project folder or `C:\Users\kqazk\bapl-local-extension`
+4. Select the cloned project folder (the one that contains `manifest.json`).
 
 ## Test
 
@@ -29,11 +29,9 @@ Market Lens is a Chrome extension that converts visible web prices into BTC, sat
 npm test
 ```
 
-## Packaging
+## Downloads
 
-The current store upload package is:
-
-- [market-lens-store.zip](C:/Users/kqazk/OneDrive/文件/Playground/market-lens-store.zip)
+There is no public ZIP release. To try the extension from source, clone the [GitHub repository](https://github.com/Larry-kang/market-lens) and follow the local development steps above.
 
 ## Privacy
 
